@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Notas</title>
+    <link rel="stylesheet" href="style.css">
+<body>
+    <div class="container">
+        <h1>Notas da Turma 🎓</h1>
+        
+        <div class="entrada">
+            <input type="number" id="inputNota" placeholder="Nota (0-10)" min="0" max="10" step="0.1">
+            <button id="btnAdicionar">Adicionar Nota</button>
+        </div>
+
+        <div class="estatisticas">
+            <p>Média: <span id="media">0</span></p>
+            <p>Aprovados: <span id="aprovados">0</span></p>
+            <p>Reprovados: <span id="reprovados">0</span></p>
+        </div>
+
+        <h3>Histórico:</h3>
+        <p id="listaNotas">-</p>
+
+        <h3>Arredondadas (map):</h3>
+        <p id="notasArredondadas">-</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
